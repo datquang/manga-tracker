@@ -127038,5 +127038,45 @@
     "publisher": "NXB Hà Nội",
     "registration_number": "5076-2026/CXBTV/1-399/HN",
     "is_manga": false
+  },
+  {
+    "title": "Hội thảo khoa học: Kĩ năng quản lí cảm xúc của giáo viên mầm non: Từ mô hình lí thuyết đến ứng dụng",
+    "author": "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "ĐHSPTPHCM",
+    "publisher": "NXB ĐHSPTPHCM",
+    "registration_number": "5169-2026/CXBTV/1-91/ĐHSPTPHCM",
+    "is_manga": false
+  },
+  {
+    "title": "Lịch tờ: Trường Cao đẳng Công nghệ Quốc tế Lilama 2",
+    "author": "Trường Cao đẳng Công nghệ Quốc tế Lilama 2",
+    "translator": "",
+    "partner": "Công ty TNHH Lịch Tao Đàn - 192 Nguyễn Thị Minh Khai, Phường Xuân Hòa, TP Hồ Chí Minh.",
+    "nxb_code": "DoN",
+    "publisher": "NXB DoN",
+    "registration_number": "5057-2026/CXBTV/3-3550/DoN",
+    "is_manga": false
+  },
+  {
+    "title": "Lịch tờ - Dai San Group",
+    "author": "Dai San Group",
+    "translator": "",
+    "partner": "Công ty TNHH Thương mại và Dịch vụ In Phúc Gia - Số nhà A22-BT7 Khu nhà ở văn phòng Bộ Công an, dự án liền kề Bắc Đại Kim, P.Định Công, Hà Nội.",
+    "nxb_code": "DoN",
+    "publisher": "NXB DoN",
+    "registration_number": "5057-2026/CXBTV/2-3550/DoN",
+    "is_manga": false
+  },
+  {
+    "title": "Lịch tường - Tổng Công ty điện lực Thành phố Hồ Chí Minh - Trung tâm chăm sóc khách hàng (EVN HCMC)",
+    "author": "Tổng Công ty điện lực Thành phố Hồ Chí Minh - Trung tâm chăm sóc khách hàng",
+    "translator": "",
+    "partner": "Công ty TNHH SX TM DV In ấn Lâm Gia Bảo - Số 390/13/3 Phan Huy Ích, P.An Hội Tây, TP. Hồ Chí Minh.",
+    "nxb_code": "DoN",
+    "publisher": "NXB DoN",
+    "registration_number": "5057-2026/CXBTV/1-3550/DoN",
+    "is_manga": false
   }
 ]
