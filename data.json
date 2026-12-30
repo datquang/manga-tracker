@@ -136208,5 +136208,305 @@
     "publisher": "NXB TrT",
     "registration_number": "5400-2026/CXBTV/1-172/TrT",
     "is_manga": false
+  },
+  {
+    "title": "Kết quả tổng điều tra kinh tế năm 2026 tỉnh Đăk Lăk",
+    "author": "Thống kê tỉnh Đăk Lăk",
+    "translator": "",
+    "partner": "Công ty TNHH thương mại và dịch vụ in Huyền Linh",
+    "nxb_code": "CT",
+    "publisher": "NXB CT",
+    "registration_number": "5449-2026/CXBTV/1-244/CT",
+    "is_manga": false
+  },
+  {
+    "title": "Lịch chúc mừng năm mới Đinh Mùi 2027 Happy new year",
+    "author": "Thanh tra tỉnh Lào Cai",
+    "translator": "",
+    "partner": "THANH TRA TỈNH LÀO CAI - Số 1134 - Đường Yên Ninh - Phường Yên Bái - Tỉnh Lào Cai",
+    "nxb_code": "DT",
+    "publisher": "NXB Dân Trí",
+    "registration_number": "5448-2026/CXBTV/1-244/DT",
+    "is_manga": false
+  },
+  {
+    "title": "Tập bài giảng trung cấp lý luận chính trị: Thực tiễn và kinh nghiệm xây dựng, phát triển tỉnh Hà Tĩnh",
+    "author": "Trường chính trị Trần Phú Hà Tĩnh",
+    "translator": "",
+    "partner": "Trường chính trị Trần Phú Hà Tĩnh",
+    "nxb_code": "LLCT",
+    "publisher": "NXB LLCT",
+    "registration_number": "5447-2026/CXBTV/1-95/LLCT",
+    "is_manga": false
+  },
+  {
+    "title": "Lịch Bloc (KT: 20x30cm 366 tờ)",
+    "author": "Công đoàn Công ty TNHH Canon Việt Nam",
+    "translator": "",
+    "partner": "Công ty Cổ phần Phát triển Đông Phương - 221 phố Vọng, phường Tương Mai, TP. Hà Nội",
+    "nxb_code": "LĐ",
+    "publisher": "NXB LĐ",
+    "registration_number": "5446-2026/CXBTV/1-375/LĐ",
+    "is_manga": false
+  },
+  {
+    "title": "Giáo trình Hệ mờ và mạng nơron",
+    "author": "Trường Đại học Kinh tế - Kỹ thuật Công nghiệp, TS. Nguyễn Đức Điển (Chủ biên), PGS. TS. Võ Thu Hà",
+    "translator": "",
+    "partner": "Công ty Cổ phần Văn hóa & Bản quyền Benito",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5444-2026/CXBTV/5-175/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Giáo trình Công nghệ sản xuất đường và bánh, kẹo",
+    "author": "Trường Đại học Kinh tế - Kỹ thuật Công nghiệp, PGS.TS. Hồ Tuấn Anh (chủ biên), ThS. Phan Thị Thanh Hương",
+    "translator": "",
+    "partner": "Công ty Cổ phần Văn hóa & Bản quyền Benito",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5444-2026/CXBTV/4-175/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "A Handbook of English - Vietnamese Contrastive Linguistics",
+    "author": "Trường Đại học Kinh tế - Kỹ thuật Công nghiệp, University of Economics - Technology for Industries, TS. Nguyễn Thị Hồng Hà, ThS. Hoàng Thị Minh Lý (Đồng chủ biên), TS. Trần Thị Hiếu Thủy",
+    "translator": "",
+    "partner": "Công ty Cổ phần Văn hóa & Bản quyền Benito",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5444-2026/CXBTV/3-175/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Giáo trình Quản trị chất lượng",
+    "author": "Trường Đại học Kinh tế - Kỹ thuật Công nghiệp, PGS. TS. Dương Thị Liễu, ThS. Nguyễn Thị Lan Anh (đồng chủ biên), ThS. Đặng Thị Thu Phương, ThS. Lê Thị Huyền, ThS. Phạm Trung Hải, ThS. Vũ Đình Chuẩn",
+    "translator": "",
+    "partner": "Công ty Cổ phần Văn hóa & Bản quyền Benito",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5444-2026/CXBTV/2-175/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Giáo trình Quản trị tài chính",
+    "author": "Trường Đại học Kinh tế - Kỹ thuật Công nghiệp, PGS. TS. Đinh Văn Thành, ThS. Phan Thị Minh Phương (Đồng chủ biên), ThS. Trần Thị Hằng, ThS. Trần Thuỳ Linh, ThS. Lê Thị Huyền, ThS. Hoàng Thị Chuyên",
+    "translator": "",
+    "partner": "Công ty Cổ phần Văn hóa & Bản quyền Benito",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5444-2026/CXBTV/1-175/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Lịch Nơi mùa xuân bắt đầu - Xuân Đinh Mùi 2027",
+    "author": "PHENIKAAMEC",
+    "translator": "",
+    "partner": "Công ty CP In và Phát triển Bao bì Hà Nội",
+    "nxb_code": "CT",
+    "publisher": "NXB CT",
+    "registration_number": "5443-2026/CXBTV/1-243/CT",
+    "is_manga": false
+  },
+  {
+    "title": "Liệu pháp dinh dưỡng theo Đông y (Bổ khí huyết, dưỡng ngũ tạng, cải thiện thể chất, phòng ngừa bệnh tật, thân tâm khỏe mạnh Bổ khí - bổ thận - khư thấp - dưỡng huyết)",
+    "author": "Chủ biên: Lý Tố Vân Tiến sĩ Viện Khoa học Quân y Trưởng khoa Dinh dưỡng, Bệnh viện Ung bướu thuộc Viện Hàn lâm Khoa học Y học Trung Quốc",
+    "translator": "Minh Thuận",
+    "partner": "CÔNG TY TNHH TIÊN PHONG BOOKS Địa chỉ: D3-NV2 ô số 30 khu đô thị mới hai bên đường Lê Trọng Tấn, phường Dương Nội, TP. Hà Nội",
+    "nxb_code": "DT",
+    "publisher": "NXB Dân Trí",
+    "registration_number": "5442-2026/CXBTV/14-245/DT",
+    "is_manga": false
+  },
+  {
+    "title": "Lấy gốc cấp tốc Tiếng Anh [ID 439800]",
+    "author": "Trà My – Nguyễn Hiền – Hồng Ngọc",
+    "translator": "",
+    "partner": "Công ty Cổ phần công nghệ giáo dục trực tuyến Aladanh Địa chỉ VP: SH41 - số 8 - ngõ 25 Nguyễn Chánh - P. Yên Hòa - TP. Hà Nội",
+    "nxb_code": "DT",
+    "publisher": "NXB Dân Trí",
+    "registration_number": "5442-2026/CXBTV/13-245/DT",
+    "is_manga": false
+  },
+  {
+    "title": "Sổ tay động từ bất quy tắc Tiếng Anh [ID 439500] - Tra cứu nhanh các dạng V1, V2, V3 - Ghi nhớ động từ theo các nhóm hình mẫu biến đổi - Hiểu cách sử dụng các từ khi đặt trong ngữ cảnh câu",
+    "author": "Thanh Huyền – Nguyễn Hiền – Hồng Ngọc",
+    "translator": "",
+    "partner": "Công ty Cổ phần công nghệ giáo dục trực tuyến Aladanh Địa chỉ VP: SH41 - số 8 - ngõ 25 Nguyễn Chánh - P. Yên Hòa - TP. Hà Nội",
+    "nxb_code": "DT",
+    "publisher": "NXB Dân Trí",
+    "registration_number": "5442-2026/CXBTV/12-245/DT",
+    "is_manga": false
+  },
+  {
+    "title": "60 Đề minh họa thi vào 10 - Môn Tiếng Anh [ID 439200] - Bám sát kiến thức Chương trình giáo dục phổ thông 2018 - Mức độ phân hóa từ dễ đến khó và cấu trúc chuẩn form theo từng sở - 100% đề thi có đáp án, lời giải và video chữa chi tiết từng ID câu hỏi",
+    "author": "Trà My – Nguyễn Hiền – Hồng Ngọc",
+    "translator": "",
+    "partner": "Công ty Cổ phần công nghệ giáo dục trực tuyến Aladanh Địa chỉ VP: SH41 - số 8 - ngõ 25 Nguyễn Chánh - P. Yên Hòa - TP. Hà Nội",
+    "nxb_code": "DT",
+    "publisher": "NXB Dân Trí",
+    "registration_number": "5442-2026/CXBTV/11-245/DT",
+    "is_manga": false
+  },
+  {
+    "title": "Luyện đề kiểm tra định kì Toán 3 (Tủ sách siêu tiếng Việt đỉnh toán - bám sát nội dung chương trình mới nhất của Bộ Giáo dục và Đào tạo)",
+    "author": "ThS. Nghiêm Thu Trang",
+    "translator": "",
+    "partner": "Công ty CP sách và Giáo dục trực tuyến Megabook 61-63 đường Khuất Duy Tiến, phường Thanh Xuân, TP. Hà Nội",
+    "nxb_code": "DT",
+    "publisher": "NXB Dân Trí",
+    "registration_number": "5442-2026/CXBTV/10-245/DT",
+    "is_manga": false
+  },
+  {
+    "title": "Bách khoa toàn thư vui nhộn - Học lễ nghĩa",
+    "author": "Tôn Tịnh",
+    "translator": "Nguyễn Hiền",
+    "partner": "CÔNG TY TNHH TIÊN PHONG BOOKS - Địa chỉ: D3-NV2 ô số 30 khu đô thị mới hai bên đường Lê Trọng Tấn, phường Dương Nội, TP. Hà Nội",
+    "nxb_code": "DT",
+    "publisher": "NXB Dân Trí",
+    "registration_number": "5442-2026/CXBTV/9-245/DT",
+    "is_manga": false
+  },
+  {
+    "title": "GAM+ Digital Marketing - Từ chiến lược đến thực thi Nền tảng thành công cho chiến dịch Marketing thời đại số (Phiên bản cập nhật mới nhất)",
+    "author": "RIO Book & Vinalink",
+    "translator": "",
+    "partner": "Công ty Cổ phần RIO Book Việt Nam - H6-SH23 Khu trung tâm khu đô thị Tây Hồ Tây, phường Xuân Đỉnh, Thành phố Hà Nội",
+    "nxb_code": "DT",
+    "publisher": "NXB Dân Trí",
+    "registration_number": "5442-2026/CXBTV/8-245/DT",
+    "is_manga": false
+  },
+  {
+    "title": "VUN VÉN – Trang bị kiến thức quản lý, xây dựng nền tảng tài chính gia đình",
+    "author": "The Human Safety Net Việt Nam, Quỹ Bảo trợ trẻ em Việt Nam",
+    "translator": "",
+    "partner": "Công ty cổ phần RIO Book Việt Nam - H6-SH23 Khu trung tâm khu đô thị Tây Hồ Tây, phường Xuân Đỉnh, Thành phố Hà Nội",
+    "nxb_code": "DT",
+    "publisher": "NXB Dân Trí",
+    "registration_number": "5442-2026/CXBTV/7-245/DT",
+    "is_manga": false
+  },
+  {
+    "title": "DẪN LỐI – Chuẩn bị kiến thức và kỹ năng để con tự tin bước vào lớp 1",
+    "author": "The Human Safety Net Việt Nam, Quỹ Bảo trợ trẻ em Việt Nam",
+    "translator": "",
+    "partner": "Công ty cổ phần RIO Book Việt Nam - H6-SH23 Khu trung tâm khu đô thị Tây Hồ Tây, phường Xuân Đỉnh, Thành phố Hà Nội",
+    "nxb_code": "DT",
+    "publisher": "NXB Dân Trí",
+    "registration_number": "5442-2026/CXBTV/6-245/DT",
+    "is_manga": false
+  },
+  {
+    "title": "SẺ CHIA – Nuôi dưỡng trí tuệ cảm xúc và kỹ năng kết nối cho trẻ",
+    "author": "The Human Safety Net Việt Nam, Quỹ Bảo trợ trẻ em Việt Nam",
+    "translator": "",
+    "partner": "Công ty cổ phần RIO Book Việt Nam - H6-SH23 Khu trung tâm khu đô thị Tây Hồ Tây, phường Xuân Đỉnh, Thành phố Hà Nội",
+    "nxb_code": "DT",
+    "publisher": "NXB Dân Trí",
+    "registration_number": "5442-2026/CXBTV/5-245/DT",
+    "is_manga": false
+  },
+  {
+    "title": "CHỞ CHE – Trang bị kỹ năng giúp trẻ an toàn ngoài đời thực và trên không gian mạng",
+    "author": "The Human Safety Net Việt Nam, Quỹ Bảo trợ trẻ em Việt Nam",
+    "translator": "",
+    "partner": "Công ty cổ phần RIO Book Việt Nam - H6-SH23 Khu trung tâm khu đô thị Tây Hồ Tây, phường Xuân Đỉnh, Thành phố Hà Nội",
+    "nxb_code": "DT",
+    "publisher": "NXB Dân Trí",
+    "registration_number": "5442-2026/CXBTV/4-245/DT",
+    "is_manga": false
+  },
+  {
+    "title": "XOA DỊU – Chăm sóc sức khỏe tinh thần và kỹ năng sơ cứu cho gia đình",
+    "author": "The Human Safety Net Việt Nam, Quỹ Bảo trợ trẻ em Việt Nam",
+    "translator": "",
+    "partner": "Công ty cổ phần RIO Book Việt Nam - H6-SH23 Khu trung tâm khu đô thị Tây Hồ Tây, phường Xuân Đỉnh, Thành phố Hà Nội",
+    "nxb_code": "DT",
+    "publisher": "NXB Dân Trí",
+    "registration_number": "5442-2026/CXBTV/3-245/DT",
+    "is_manga": false
+  },
+  {
+    "title": "SỔ TAY QUY TRÌNH SẢN XUẤT CÁC LOẠI CÂY TRỒNG NÔNG NGHIỆP TRÊN ĐỊA BÀN TỈNH THANH HÓA",
+    "author": "SỞ NÔNG NGHIỆP VÀ MÔI TRƯỜNG TỈNH THANH HÓA - CHI CỤC TRỒNG TRỌT VÀ BẢO VỆ THỰC VẬT",
+    "translator": "",
+    "partner": "CHI CỤC TRỒNG TRỌT VÀ BẢO VỆ THỰC VẬT THANH HÓA - Tân Thọ, phường Đông Sơn, tỉnh Thanh Hóa",
+    "nxb_code": "DT",
+    "publisher": "NXB Dân Trí",
+    "registration_number": "5442-2026/CXBTV/2-245/DT",
+    "is_manga": false
+  },
+  {
+    "title": "The Source - Nội lực – Chuyển hóa cuộc đời bằng sức mạnh não bộ",
+    "author": "Tiến sĩ Tara Swart",
+    "translator": "Minh Huy – Hiếu Nguyễn",
+    "partner": "Công ty TNHH Văn Hóa Sáng Tạo Trí Việt - First News - 11 I-H Nguyễn Thị Minh Khai, Phường Sài Gòn, TP Hồ Chí Minh",
+    "nxb_code": "DT",
+    "publisher": "NXB Dân Trí",
+    "registration_number": "5442-2026/CXBTV/1-245/DT",
+    "is_manga": false
+  },
+  {
+    "title": "Thông tin sinh hoạt chi bộ (01/2027)",
+    "author": "Ban Tuyên giáo Thành ủy Hà Nội",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "HN",
+    "publisher": "NXB Hà Nội",
+    "registration_number": "5441-2026/CXBTV/1-424/HN",
+    "is_manga": false
+  },
+  {
+    "title": "Triệu Việt Vương Di sản lịch sử và khát vọng vươn xa",
+    "author": "Ủy ban nhân dân xã Triệu Việt Vương, tỉnh Hưng Yên",
+    "translator": "",
+    "partner": "Đàm Thị Tấm (Địa chỉ: Đại học Thái Nguyên)",
+    "nxb_code": "ĐHTN",
+    "publisher": "NXB ĐHTN",
+    "registration_number": "5440-2026/CXBTV/2-270/ĐHTN",
+    "is_manga": false
+  },
+  {
+    "title": "Giáo trình Bồi dưỡng phát triển năng lực Giảng dạy tiếng dân tộc thiểu số (tiếng Mông) theo chương trình Giáo dục phổ thông 2018 cho Giáo viên, Cán bộ quản lý công tác tại vùng đồng bào dân tộc thiểu số và miền núi khu vực biên giới phía Bắc",
+    "author": "TS. Lục Quang Tấn (chủ biên), ThS. Nguyễn Thái Hùng - ThS. Cự Minh Sơn, CN. Thào Seo Lử - CN. Hùng Đại Kỳ",
+    "translator": "",
+    "partner": "Nguyễn Thái Hùng (Địa chỉ: Phân hiệu Đại học Thái Nguyên tại Hà Giang)",
+    "nxb_code": "ĐHTN",
+    "publisher": "NXB ĐHTN",
+    "registration_number": "5440-2026/CXBTV/1-270/ĐHTN",
+    "is_manga": false
+  },
+  {
+    "title": "L’Officiel Vietnam Hommes",
+    "author": "Face & Style Republik Vietnam Co.",
+    "translator": "",
+    "partner": "Công ty TNHH Thời trang và truyền thông Face & Style Republik Vietnam. Địa chỉ: 292/15 Điện Biên Phủ, Phường Gia Định, TP. HCM",
+    "nxb_code": "PN",
+    "publisher": "NXB Phụ Nữ",
+    "registration_number": "5439-2026/CXBTV/21-133/PN",
+    "is_manga": false
+  },
+  {
+    "title": "Elle DYNAMITE, Tóc Tiên - Vẹn nguyên niềm hứng khởi.",
+    "author": "Nhiều tác giả",
+    "translator": "",
+    "partner": "CÔNG TY TNHH DỊCH VỤ QUẢNG CÁO VÀ TRUYỀN THÔNG CHÂU Á (Địa chỉ: 124 Điện Biên Phủ, Phường Tân Định, TPHCM)",
+    "nxb_code": "PN",
+    "publisher": "NXB Phụ Nữ",
+    "registration_number": "5439-2026/CXBTV/20-133/PN",
+    "is_manga": false
+  },
+  {
+    "title": "Elle CAITY FREEDOM TO BE, Quyền lực mới trong sáng tạo thời trang",
+    "author": "Nhiều tác giả",
+    "translator": "",
+    "partner": "CÔNG TY TNHH DỊCH VỤ QUẢNG CÁO VÀ TRUYỀN THÔNG CHÂU Á (Địa chỉ: 124 Điện Biên Phủ, Phường Tân Định, TPHCM)",
+    "nxb_code": "PN",
+    "publisher": "NXB Phụ Nữ",
+    "registration_number": "5439-2026/CXBTV/19-133/PN",
+    "is_manga": false
   }
 ]
