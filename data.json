@@ -136508,5 +136508,205 @@
     "publisher": "NXB Phụ Nữ",
     "registration_number": "5439-2026/CXBTV/19-133/PN",
     "is_manga": false
+  },
+  {
+    "title": "Travellive - Hotlist Travellive Editor's Pick 2026",
+    "author": "Nhiều tác giả",
+    "translator": "Travellive",
+    "partner": "Liên kết xuất bản: Chi nhánh Công ty Cổ phần Truyền thông Hoa và Lê (Địa chỉ: 59 Thợ Nhuộm, Phường Cửa Nam, Thành phố Hà Nội)",
+    "nxb_code": "PN",
+    "publisher": "NXB Phụ Nữ",
+    "registration_number": "5512-2026/CXBTV/7-136/PN",
+    "is_manga": false
+  },
+  {
+    "title": "Thời thơ ngây",
+    "author": "Edith Wharton",
+    "translator": "Vĩnh Ngân",
+    "partner": "LK với Công ty CP Sách Lightbooks",
+    "nxb_code": "PN",
+    "publisher": "NXB Phụ Nữ",
+    "registration_number": "5512-2026/CXBTV/6-136/PN",
+    "is_manga": false
+  },
+  {
+    "title": "Nhành xuân mưa thu",
+    "author": "Liêm Thập Lý",
+    "translator": "Hân Vũ",
+    "partner": "LK với nhãn sách Teatime Công ty CP Sách Lightbooks",
+    "nxb_code": "PN",
+    "publisher": "NXB Phụ Nữ",
+    "registration_number": "5512-2026/CXBTV/5-136/PN",
+    "is_manga": false
+  },
+  {
+    "title": "Hạ đắng",
+    "author": "Hòe Tự Thanh Đường",
+    "translator": "Thu Giao",
+    "partner": "LK với nhãn sách Teatime Công ty CP Sách Lightbooks",
+    "nxb_code": "PN",
+    "publisher": "NXB Phụ Nữ",
+    "registration_number": "5512-2026/CXBTV/4-136/PN",
+    "is_manga": false
+  },
+  {
+    "title": "Nhớ em tập 2",
+    "author": "Đằng La Vi Chi",
+    "translator": "Tiêu Thính Vũ Thanh",
+    "partner": "LK với nhãn sách Teatime Công ty CP Sách Lightbooks",
+    "nxb_code": "PN",
+    "publisher": "NXB Phụ Nữ",
+    "registration_number": "5512-2026/CXBTV/3-136/PN",
+    "is_manga": false
+  },
+  {
+    "title": "Nhớ em tập 1",
+    "author": "Đằng La Vi Chi",
+    "translator": "Tiêu Thính Vũ Thanh",
+    "partner": "LK với nhãn sách Teatime Công ty CP Sách Lightbooks",
+    "nxb_code": "PN",
+    "publisher": "NXB Phụ Nữ",
+    "registration_number": "5512-2026/CXBTV/2-136/PN",
+    "is_manga": false
+  },
+  {
+    "title": "Tự học đa ngôn ngữ trong kỷ nguyên AI",
+    "author": "Ien Dao",
+    "translator": "",
+    "partner": "Công ty TNHH Sách và Truyền thông Việt Nam/Địa chỉ: Số 28, Lô A, khu dịch vụ 7,2ha Vĩnh Phúc, phường Ngọc Hà, thành Phố Hà Nội, Việt Nam.",
+    "nxb_code": "PN",
+    "publisher": "NXB Phụ Nữ",
+    "registration_number": "5512-2026/CXBTV/1-136/PN",
+    "is_manga": false
+  },
+  {
+    "title": "Cố gắng từng ngày",
+    "author": "Thích Thiện Danh",
+    "translator": "",
+    "partner": "Thích Thiện Danh, Chùa Bình Điền, thôn Thuận Lợi, xã Bình Điền, thành phố Huế",
+    "nxb_code": "ThuH",
+    "publisher": "NXB ThuH",
+    "registration_number": "5494-2026/CXBTV/5-165/ThuH",
+    "is_manga": false
+  },
+  {
+    "title": "Dòng sông viễn mộng (Tập thơ)",
+    "author": "Đức Thùy",
+    "translator": "",
+    "partner": "Đức Thùy, 3 Kiệt 25 Hai Bà Trưng, phường Thuận Hóa, thành phố Huế",
+    "nxb_code": "ThuH",
+    "publisher": "NXB ThuH",
+    "registration_number": "5494-2026/CXBTV/4-165/ThuH",
+    "is_manga": false
+  },
+  {
+    "title": "Trải lòng vào trang sách",
+    "author": "Khuynh Diệp",
+    "translator": "",
+    "partner": "Khuynh Diệp, 124 đường số 19, phường Thông Tây Hội, thành phố Hồ Chí Minh",
+    "nxb_code": "ThuH",
+    "publisher": "NXB ThuH",
+    "registration_number": "5494-2026/CXBTV/3-165/ThuH",
+    "is_manga": false
+  },
+  {
+    "title": "Người về phía dòng sông (Thơ)",
+    "author": "Hồ Dần",
+    "translator": "",
+    "partner": "Hồ Dần, 10/26 Lương Văn Can, phường An Cựu, thành phố Huế",
+    "nxb_code": "ThuH",
+    "publisher": "NXB ThuH",
+    "registration_number": "5494-2026/CXBTV/2-165/ThuH",
+    "is_manga": false
+  },
+  {
+    "title": "Võ thuật với sứ mệnh giáo dục thế hệ trẻ",
+    "author": "Nguyễn Văn Dũng",
+    "translator": "",
+    "partner": "Nguyễn Văn Dũng, 8 Trương Định, phường Thuận Hóa, thành phố Huế",
+    "nxb_code": "ThuH",
+    "publisher": "NXB ThuH",
+    "registration_number": "5494-2026/CXBTV/1-165/ThuH",
+    "is_manga": false
+  },
+  {
+    "title": "HÀNH TRÌNH CHINH PHỤC HÓA VÔ CƠ - Lớp 12",
+    "author": "TENSCHOOL - PHẠM VĂN TRỌNG",
+    "translator": "",
+    "partner": "Hộ Kinh Doanh Tenschool - Địa chỉ: Đội 9, Thôn Thượng Tiết, Xã Mỹ Đức, Thành phố Hà Nội",
+    "nxb_code": "DT",
+    "publisher": "NXB Dân Trí",
+    "registration_number": "5493-2026/CXBTV/9-246/DT",
+    "is_manga": false
+  },
+  {
+    "title": "HÀNH TRÌNH CHINH PHỤC HÓA HỮU CƠ - Lớp 12",
+    "author": "TENSCHOOL - PHẠM VĂN TRỌNG",
+    "translator": "",
+    "partner": "Hộ Kinh Doanh Tenschool - Địa chỉ: Đội 9, Thôn Thượng Tiết, Xã Mỹ Đức, Thành phố Hà Nội",
+    "nxb_code": "DT",
+    "publisher": "NXB Dân Trí",
+    "registration_number": "5493-2026/CXBTV/8-246/DT",
+    "is_manga": false
+  },
+  {
+    "title": "Bài Tập Rèn Phản Xạ Tính Nhanh - 8 phương pháp tính nhanh, 60 mẹo tính khéo - Luyện tập mỗi ngày, 1 giây 1 bài (Tiểu học + Trung học cơ sở)",
+    "author": "Moribooks",
+    "translator": "",
+    "partner": "Hộ kinh doanh Tekno VN - Địa chỉ: Số 240 Lương Thế Vinh, Tổ 13, phường Nam Định, tỉnh Ninh Bình",
+    "nxb_code": "DT",
+    "publisher": "NXB Dân Trí",
+    "registration_number": "5493-2026/CXBTV/7-246/DT",
+    "is_manga": false
+  },
+  {
+    "title": "60 Bí Quyết Tính Nhanh - Tự Tin Chinh Phục Toán Học - 8 Phương pháp tính nhanh - 60 Mẹo tính khéo (Tiểu học + Trung học cơ sở)",
+    "author": "Moribooks",
+    "translator": "",
+    "partner": "Hộ kinh doanh Tekno VN - Địa chỉ: Số 240 Lương Thế Vinh, Tổ 13, phường Nam Định, tỉnh Ninh Bình",
+    "nxb_code": "DT",
+    "publisher": "NXB Dân Trí",
+    "registration_number": "5493-2026/CXBTV/6-246/DT",
+    "is_manga": false
+  },
+  {
+    "title": "Chinh Phục Toán Thực Tế Bằng Phương Pháp Vẽ Sơ Đồ Dành Cho Học Sinh Tiểu Học - 40 dạng Toán trọng tâm - 100 bài Toán gốc tiêu biểu - 100 mẫu sơ đồ giải - 100 bài tập biến thể",
+    "author": "Moribooks",
+    "translator": "",
+    "partner": "Hộ kinh doanh Tekno VN - Địa chỉ: Số 240 Lương Thế Vinh, Tổ 13, phường Nam Định, tỉnh Ninh Bình",
+    "nxb_code": "DT",
+    "publisher": "NXB Dân Trí",
+    "registration_number": "5493-2026/CXBTV/5-246/DT",
+    "is_manga": false
+  },
+  {
+    "title": "Kỹ thuật CASIO từ A-Z Dành cho kỳ thi: Trên trường - THPT Quốc gia - TSA - HSA - V-ACT (Dùng cho dòng máy CASIO 580/880/880Plus)",
+    "author": "Nguyễn Tiến Đạt",
+    "translator": "",
+    "partner": "Hộ kinh doanh Lớp học Toán thầy Đạt - Địa chỉ: Số 96B, Ngõ Hòa Bình 6, tổ 15B, Phường Bạch Mai, Tp Hà Nội",
+    "nxb_code": "DT",
+    "publisher": "NXB Dân Trí",
+    "registration_number": "5493-2026/CXBTV/4-246/DT",
+    "is_manga": false
+  },
+  {
+    "title": "NGỮ PHÁP TIẾNG TRUNG TỔNG HỢP 综合汉语语法 Tập 2 第二册 Quyết định hôm nay - Thành công mai sau",
+    "author": "HOA NGỮ NHỮNG NGƯỜI BẠN 联谊中心",
+    "translator": "",
+    "partner": "Công ty Cổ phần Sách điện tử Waka Tầng 6, Tháp văn phòng quốc tế Hòa Bình, số 106 đường Hoàng Quốc Việt, Phường Nghĩa Đô, Thành phố Hà Nội",
+    "nxb_code": "DT",
+    "publisher": "NXB Dân Trí",
+    "registration_number": "5493-2026/CXBTV/3-246/DT",
+    "is_manga": false
+  },
+  {
+    "title": "Hành trình rạng rỡ Sổ tay chăm sóc phụ nữ trong điều trị ung thư với thuốc đích và nội tiết",
+    "author": "Hội Miễn dịch trị liệu ung thư Việt Nam - PGS.TS.BS Phạm Cẩm Phương và TS.BS Lê Thị Yến, Logo Công ty TNHH AstraZeneca Việt Nam (đơn vị phối hợp tổ chức bản thảo và tài trợ in ấn).",
+    "translator": "",
+    "partner": "Hội Miễn dịch trị liệu ung thư Việt Nam. Địa chỉ: BT1, Dãy 16A6, Làng Việt Kiều Châu Âu, Phường Hà Đông, TP. Hà Nội",
+    "nxb_code": "DT",
+    "publisher": "NXB Dân Trí",
+    "registration_number": "5493-2026/CXBTV/2-246/DT",
+    "is_manga": false
   }
 ]
