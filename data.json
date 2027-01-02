@@ -136708,5 +136708,1305 @@
     "publisher": "NXB Dân Trí",
     "registration_number": "5493-2026/CXBTV/2-246/DT",
     "is_manga": false
+  },
+  {
+    "title": "KỶ YẾU HỘI THẢO KHOA HỌC - Tái thiết hệ thống thông tin trong kỷ nguyên AI: Nền tảng cho phát triển bền vững",
+    "author": "Đại học Kinh tế quốc dân, Trường Công nghệ, Khoa Hệ thống thông tin quản lý",
+    "translator": "",
+    "partner": "Khoa Hệ thống thông tin quản lý, Trường Công nghệ, Đại học Kinh tế Quốc dân - Địa chỉ: 207 đường Giải Phóng , Hà Nội",
+    "nxb_code": "DT",
+    "publisher": "NXB Dân Trí",
+    "registration_number": "5493-2026/CXBTV/1-246/DT",
+    "is_manga": false
+  },
+  {
+    "title": "Proceedings of the Second International Conference on Artificial Intelligence: AI-Native for Universities and Industry in 2026",
+    "author": "Trường Đại học CMC",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "KTTC",
+    "publisher": "NXB KTTC",
+    "registration_number": "5492-2026/CXBTV/12-200/KTTC",
+    "is_manga": false
+  },
+  {
+    "title": "Sổ tay Điều hành cơ sở giáo dục trong kỷ nguyên mới Cẩm nang quản trị - Vận hành chuẩn hóa & Đổi mới sáng tạo",
+    "author": "Hội Giáo dục và Đào tạo Thành phố Hồ Chí Minh TS. Bùi Quang Điệp (Chủ biên) TS. Nguyễn Công Thiện TS. Trần Hải Trung",
+    "translator": "",
+    "partner": "Công ty TNHH Tư vấn Giáo dục và Hướng nghiệp Song Nguyễn 15/101/28 Phạm Ngọc Thạch, Tổ 63, Khu phố 5, phường Phú Lợi, TP HCM",
+    "nxb_code": "KTTC",
+    "publisher": "NXB KTTC",
+    "registration_number": "5492-2026/CXBTV/11-200/KTTC",
+    "is_manga": false
+  },
+  {
+    "title": "Giáo dục thời AI Tái định hình bản sắc và giá trị thực trong kỷ nguyên trí tuệ nhân tạo",
+    "author": "Hội Giáo dục và Đào tạo Thành phố Hồ Chí Minh Đồng Chủ biên TS. Bùi Quang Điệp TS. Nguyễn Công Thiện ThS. Nguyễn Hồng Thanh",
+    "translator": "",
+    "partner": "Công ty TNHH Tư vấn Giáo dục và Hướng nghiệp Song Nguyễn 15/101/28 Phạm Ngọc Thạch, Tổ 63, Khu phố 5, phường Phú Lợi, TP HCM",
+    "nxb_code": "KTTC",
+    "publisher": "NXB KTTC",
+    "registration_number": "5492-2026/CXBTV/10-200/KTTC",
+    "is_manga": false
+  },
+  {
+    "title": "Giáo trình Quản trị xuất nhập khẩu",
+    "author": "Đại học Trà Vinh Trường Kinh tế, Luật Ban biên soạn TS. Nguyễn Thị Thúy Loan (Chủ biên) ThS. Dương Kim Hậu · ThS. Đặng Thị Phương Nga · ThS. Phạm Như Trúc",
+    "translator": "",
+    "partner": "Hộ kinh doanh nhà sách Chính trị pháp luật Việt Nam Địa chỉ: 53 kênh 19/5 phường Tây Thạnh, Thành phố Hồ Chí Minh",
+    "nxb_code": "KTTC",
+    "publisher": "NXB KTTC",
+    "registration_number": "5492-2026/CXBTV/9-200/KTTC",
+    "is_manga": false
+  },
+  {
+    "title": "Tổng điều tra kinh tế năm 2026 - Kết quả hoạt động của các tổ chức tôn giáo, tín ngưỡng, hiệp hội, tổ chức phi Chính phủ nước ngoài tại Việt Nam",
+    "author": "Cục Thống kê",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "KTTC",
+    "publisher": "NXB KTTC",
+    "registration_number": "5492-2026/CXBTV/8-200/KTTC",
+    "is_manga": false
+  },
+  {
+    "title": "Tổng điều tra kinh tế năm 2026 - Kết quả hoạt động của cơ sở sản xuất kinh doanh cá thể phi nông lâm nghiệp, thủy sản",
+    "author": "Cục Thống kê",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "KTTC",
+    "publisher": "NXB KTTC",
+    "registration_number": "5492-2026/CXBTV/7-200/KTTC",
+    "is_manga": false
+  },
+  {
+    "title": "Tổng điều tra kinh tế năm 2026 - Ứng dụng công nghệ thông tin trong sản xuất kinh doanh",
+    "author": "Cục Thống kê",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "KTTC",
+    "publisher": "NXB KTTC",
+    "registration_number": "5492-2026/CXBTV/6-200/KTTC",
+    "is_manga": false
+  },
+  {
+    "title": "Tổng điều tra kinh tế năm 2026 - Kết quả hoạt động vận tải, kho bãi",
+    "author": "Cục Thống kê",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "KTTC",
+    "publisher": "NXB KTTC",
+    "registration_number": "5492-2026/CXBTV/5-200/KTTC",
+    "is_manga": false
+  },
+  {
+    "title": "Tổng điều tra kinh tế năm 2026 - Kết quả hoạt động ngành thương mại",
+    "author": "Cục Thống kê",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "KTTC",
+    "publisher": "NXB KTTC",
+    "registration_number": "5492-2026/CXBTV/4-200/KTTC",
+    "is_manga": false
+  },
+  {
+    "title": "Tổng điều tra kinh tế năm 2026 - Hoạt động gia công hàng hóa với nước ngoài của doanh nghiệp",
+    "author": "Cục Thống kê",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "KTTC",
+    "publisher": "NXB KTTC",
+    "registration_number": "5492-2026/CXBTV/3-200/KTTC",
+    "is_manga": false
+  },
+  {
+    "title": "Tổng điều tra kinh tế năm 2026 - Hoạt động của các chi nhánh, công ty con nước ngoài tại Việt Nam",
+    "author": "Cục Thống kê",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "KTTC",
+    "publisher": "NXB KTTC",
+    "registration_number": "5492-2026/CXBTV/2-200/KTTC",
+    "is_manga": false
+  },
+  {
+    "title": "Tổng điều tra kinh tế năm 2026- Kết quả chính thức",
+    "author": "Cục Thống kê",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "KTTC",
+    "publisher": "NXB KTTC",
+    "registration_number": "5492-2026/CXBTV/1-200/KTTC",
+    "is_manga": false
+  },
+  {
+    "title": "Giáo trình Hệ mờ và mạng nơron",
+    "author": "Trường Đại học Kinh tế - Kỹ thuật Công nghiệp, TS. Nguyễn Đức Điển (Chủ biên), PGS. TS. Võ Thu Hà",
+    "translator": "",
+    "partner": "Công ty Cổ phần Văn hóa & Bản quyền Benito",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/28-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Giáo trình Công nghệ sản xuất đường và bánh, kẹo",
+    "author": "Trường Đại học Kinh tế - Kỹ thuật Công nghiệp, PGS.TS. Hồ Tuấn Anh (chủ biên), ThS. Phan Thị Thanh Hương",
+    "translator": "",
+    "partner": "Công ty Cổ phần Văn hóa & Bản quyền Benito",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/27-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "A Handbook of English - Vietnamese Contrastive Linguistics",
+    "author": "Trường Đại học Kinh tế - Kỹ thuật Công nghiệp, University of Economics - Technology for Industries, TS. Nguyễn Thị Hồng Hà, ThS. Hoàng Thị Minh Lý (Đồng chủ biên), TS. Trần Thị Hiếu Thủy",
+    "translator": "",
+    "partner": "Công ty Cổ phần Văn hóa & Bản quyền Benito",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/26-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Giáo trình Quản trị chất lượng",
+    "author": "Trường Đại học Kinh tế - Kỹ thuật Công nghiệp, PGS. TS. Dương Thị Liễu, ThS. Nguyễn Thị Lan Anh (đồng chủ biên), ThS. Đặng Thị Thu Phương, ThS. Lê Thị Huyền, ThS. Phạm Trung Hải, ThS. Vũ Đình Chuẩn",
+    "translator": "",
+    "partner": "Công ty Cổ phần Văn hóa & Bản quyền Benito",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/25-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Giáo trình Quản trị tài chính",
+    "author": "Trường Đại học Kinh tế - Kỹ thuật Công nghiệp, PGS. TS. Đinh Văn Thành, ThS. Phan Thị Minh Phương (Đồng chủ biên), ThS. Trần Thị Hằng, ThS. Trần Thuỳ Linh, ThS. Lê Thị Huyền, ThS. Hoàng Thị Chuyên",
+    "translator": "",
+    "partner": "Công ty Cổ phần Văn hóa & Bản quyền Benito",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/24-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Tớ khéo dùng tiếng Việt (Quyển 2) Hiểu rõ nghĩa từ - Dùng từ đúng ý - Nói, viết tự tin; 4000+ từ và cách dùng mở rộng qua sơ đồ tư duy và hình ảnh (Dành cho học sinh tiểu học)",
+    "author": "Nguyễn Thị Hồng Thắm",
+    "translator": "",
+    "partner": "Công ty TNHH Giáo dục Edmicro",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/23-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Tớ khéo dùng tiếng Việt (Quyển 1) Hiểu rõ nghĩa từ - Dùng từ đúng ý - Nói, viết tự tin; 4000+ từ và cách dùng mở rộng qua sơ đồ tư duy và hình ảnh (Dành cho học sinh tiểu học)",
+    "author": "Nguyễn Thị Hồng Thắm",
+    "translator": "",
+    "partner": "Công ty TNHH Giáo dục Edmicro",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/22-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Note tốc độ - Công thức Hình THCS",
+    "author": "Mr. Mất Gốc",
+    "translator": "",
+    "partner": "Công ty CP sách và Giáo dục trực tuyến Megabook",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/21-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Mẹ ơi mẹ ở đâu?",
+    "author": "Dương Thanh Ngọc",
+    "translator": "",
+    "partner": "Công ty Cổ phần Bonbee",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/20-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Bên dòng sông quê",
+    "author": "Nguyễn Thị Chăm",
+    "translator": "",
+    "partner": "Nguyễn Thị Chăm",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/19-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Lịch cát tường Đinh Mùi 2027",
+    "author": "Tuệ Tâm",
+    "translator": "",
+    "partner": "Công ty TNHH Tiên Phong Books",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/18-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Tuyển tập truyện cổ tích Việt Nam hay nhất (Tủ sách Người kể chuyện)",
+    "author": "Thùy Linh sưu tầm và tuyển chọn",
+    "translator": "",
+    "partner": "Công ty TNHH Thương mại & Dịch vụ Văn hoá Đinh Tị",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/17-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Tâm tình",
+    "author": "Dương Xuân Linh",
+    "translator": "",
+    "partner": "Dương Xuân Linh",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/16-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Tranh cổ động tuyên truyền Kỷ niệm 80 năm ngày thành lập QĐND Việt Nam (22.12.2044 - 22.12.2024) 35 năm ngày hội quốc phòng toàn dân (22.12.1989 - 22.12.2024",
+    "author": "Cục Tuyên huấn",
+    "translator": "",
+    "partner": "Cục Tuyên huấn",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/15-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Tài liệu Lịch sử Đảng Cộng sản Việt Nam (Dùng cho đào tạo nhân viên chuyên môn kỹ thuật trình độ trung cấp trong Quân đội nhân dân Việt Nam, đối tượng 24 tháng)",
+    "author": "Cục Tuyên huấn",
+    "translator": "",
+    "partner": "Cục Tuyên huấn",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/14-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "ĐỌC VỊ CON NGƯỜI/Nhận diện và thích ứng với từng khách hàng bằng mô hình DISC/Thấu hiểu, không thao túng",
+    "author": "AN ĐOÀN/Hơn 20 năm dẫn đoàn khách quốc tế",
+    "translator": "",
+    "partner": "Công ty TNHH Sách và Truyền thông Việt Nam",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/13-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "100 điều tự hào Việt Nam Tủ sách Bách khoa tri thức",
+    "author": "Lời: Phan Hạnh - An Nghĩa Minh họa: Tuyết Hoàng - Nga Coca Cố vấn nội dung: Diễn giả Phan Đăng",
+    "translator": "",
+    "partner": "Công ty TNHH Thương mại và dịch vụ văn hóa Đinh Tị",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/12-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Landscape",
+    "author": "Chason & Co",
+    "translator": "",
+    "partner": "Công Ty TNHH Exus",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/11-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Botanicals",
+    "author": "Chason & Co",
+    "translator": "",
+    "partner": "Công Ty TNHH Exus",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/10-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Tín ngưỡng thờ mẫu tam phủ, tứ phủ: Nhận thức, thực hành và bảo tồn di sản",
+    "author": "Bình An",
+    "translator": "",
+    "partner": "Nguyễn Công Luyến; Bút danh: Bình An.",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/9-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Hồ Chí Minh - Một hệ văn hóa Việt Nam: Văn hóa tổ chức và phong cách lãnh đạo",
+    "author": "Khu di tích Hồ Chí Minh tại Phủ Chủ tịch Thạc sĩ Vũ Thị Kim Yến (Sưu tầm, biên soạn)",
+    "translator": "",
+    "partner": "Cty CP Tri Thức Văn Hóa Sách Việt Nam (VIETNAMBOOK)",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/8-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Hồ Chí Minh - Một hệ văn hóa Việt Nam: Văn hóa đọc, tự học và tư duy độc lập",
+    "author": "Khu di tích Hồ Chí Minh tại Phủ Chủ tịch Thạc sĩ Vũ Thị Kim Yến (Sưu tầm, biên soạn)",
+    "translator": "",
+    "partner": "Cty CP Tri Thức Văn Hóa Sách Việt Nam (VIETNAMBOOK)",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/7-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Hồ Chí Minh - Một hệ văn hóa Việt Nam: Văn hóa \"dân là gốc\"",
+    "author": "Khu di tích Hồ Chí Minh tại Phủ Chủ tịch Thạc sĩ Vũ Thị Kim Yến (Sưu tầm, biên soạn)",
+    "translator": "",
+    "partner": "Cty CP Tri Thức Văn Hóa Sách Việt Nam (VIETNAMBOOK)",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/6-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Hồ Chí Minh - Một hệ văn hóa Việt Nam: Văn hóa đạo đức và nêu gương",
+    "author": "Khu di tích Hồ Chí Minh tại Phủ Chủ tịch Thạc sĩ Vũ Thị Kim Yến (Sưu tầm, biên soạn)",
+    "translator": "",
+    "partner": "Cty CP Tri Thức Văn Hóa Sách Việt Nam (VIETNAMBOOK)",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/5-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Hồ Chí Minh - Một hệ văn hóa Việt Nam: Văn hóa làm người",
+    "author": "Khu di tích Hồ Chí Minh tại Phủ Chủ tịch Thạc sĩ Vũ Thị Kim Yến (Sưu tầm, biên soạn)",
+    "translator": "",
+    "partner": "Cty CP Tri Thức Văn Hóa Sách Việt Nam (VIETNAMBOOK)",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/4-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Việt Nam đất nước con người - Theo bước tiền nhân gìn giữ dựng xây đất nước",
+    "author": "Dương Đức Thịnh (Sưu tầm, biên soạn)",
+    "translator": "",
+    "partner": "Cty CP Tri Thức Văn Hóa Sách Việt Nam (VIETNAMBOOK)",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/3-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Những miền xanh ký ức",
+    "author": "Đoàn Văn Nghĩa",
+    "translator": "",
+    "partner": "Đoàn Văn Nghĩa",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/2-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "ベトナム賃貸物件情報 - Thông tin bất động sản cho thuê tại Việt Nam",
+    "author": "Vietnamhousing.vn",
+    "translator": "",
+    "partner": "Vietnamhousing.vn",
+    "nxb_code": "TrT",
+    "publisher": "NXB TrT",
+    "registration_number": "5491-2026/CXBTV/1-174/TrT",
+    "is_manga": false
+  },
+  {
+    "title": "Thủ phú bắt đầu từ làn sóng AI",
+    "author": "Lộ Đại Đầu",
+    "translator": "Verbooks",
+    "partner": "Công ty Cổ phần Văn hoá và Truyền thông VER. Địa chỉ: Số 9D, Hẻm 193/30/2, Phố Cầu Cốc, TDP Hạnh, Phường Tây Mỗ, Thành Phố Hà Nội",
+    "nxb_code": "LĐ",
+    "publisher": "NXB LĐ",
+    "registration_number": "5490-2026/CXBTV/11-373/LĐ",
+    "is_manga": false
+  },
+  {
+    "title": "Ác mộng sứ đồ",
+    "author": "Ôn Nhu Khuyến Thuỵ Sư",
+    "translator": "Verbooks",
+    "partner": "Công ty Cổ phần Văn hoá và Truyền thông VER. Địa chỉ: Số 9D, Hẻm 193/30/2, Phố Cầu Cốc, TDP Hạnh, Phường Tây Mỗ, Thành Phố Hà Nội",
+    "nxb_code": "LĐ",
+    "publisher": "NXB LĐ",
+    "registration_number": "5490-2026/CXBTV/10-373/LĐ",
+    "is_manga": false
+  },
+  {
+    "title": "Hiệp hội lập trình hiện thực",
+    "author": "Mộc Dã Mã",
+    "translator": "Verbooks",
+    "partner": "Công ty Cổ phần Văn hoá và Truyền thông VER. Địa chỉ: Số 9D, Hẻm 193/30/2, Phố Cầu Cốc, TDP Hạnh, Phường Tây Mỗ, Thành Phố Hà Nội",
+    "nxb_code": "LĐ",
+    "publisher": "NXB LĐ",
+    "registration_number": "5490-2026/CXBTV/9-373/LĐ",
+    "is_manga": false
+  },
+  {
+    "title": "Tinh hà chi chủ",
+    "author": "Phong Tiên",
+    "translator": "Verbooks",
+    "partner": "Công ty Cổ phần Văn hoá và Truyền thông VER. Địa chỉ: Số 9D, Hẻm 193/30/2, Phố Cầu Cốc, TDP Hạnh, Phường Tây Mỗ, Thành Phố Hà Nội",
+    "nxb_code": "LĐ",
+    "publisher": "NXB LĐ",
+    "registration_number": "5490-2026/CXBTV/8-373/LĐ",
+    "is_manga": false
+  },
+  {
+    "title": "Thi quái tu hành bút ký",
+    "author": "Thành Thượng Quân",
+    "translator": "Verbooks",
+    "partner": "Công ty Cổ phần Văn hoá và Truyền thông VER. Địa chỉ: Số 9D, Hẻm 193/30/2, Phố Cầu Cốc, TDP Hạnh, Phường Tây Mỗ, Thành Phố Hà Nội",
+    "nxb_code": "LĐ",
+    "publisher": "NXB LĐ",
+    "registration_number": "5490-2026/CXBTV/7-373/LĐ",
+    "is_manga": false
+  },
+  {
+    "title": "Trọc thế võ tôn",
+    "author": "Lâm Thủ Kính",
+    "translator": "Verbooks",
+    "partner": "Công ty Cổ phần Văn hoá và Truyền thông VER. Địa chỉ: Số 9D, Hẻm 193/30/2, Phố Cầu Cốc, TDP Hạnh, Phường Tây Mỗ, Thành Phố Hà Nội",
+    "nxb_code": "LĐ",
+    "publisher": "NXB LĐ",
+    "registration_number": "5490-2026/CXBTV/6-373/LĐ",
+    "is_manga": false
+  },
+  {
+    "title": "Xin đừng độ kiếp lúc thi đại học",
+    "author": "Tối Bạch Đích Ô Nha",
+    "translator": "Verbooks",
+    "partner": "Công ty Cổ phần Văn hoá và Truyền thông VER. Địa chỉ: Số 9D, Hẻm 193/30/2, Phố Cầu Cốc, TDP Hạnh, Phường Tây Mỗ, Thành Phố Hà Nội",
+    "nxb_code": "LĐ",
+    "publisher": "NXB LĐ",
+    "registration_number": "5490-2026/CXBTV/5-373/LĐ",
+    "is_manga": false
+  },
+  {
+    "title": "Cái Quái Gì! Ta Có Hệ Thống Tiên Tộc Trường Sinh",
+    "author": "Tân Lão Bản",
+    "translator": "Verbooks",
+    "partner": "Công ty Cổ phần Văn hoá và Truyền thông VER. Địa chỉ: Số 9D, Hẻm 193/30/2, Phố Cầu Cốc, TDP Hạnh, Phường Tây Mỗ, Thành Phố Hà Nội",
+    "nxb_code": "LĐ",
+    "publisher": "NXB LĐ",
+    "registration_number": "5490-2026/CXBTV/4-373/LĐ",
+    "is_manga": false
+  },
+  {
+    "title": "Nghề nghiệp của ta quá có cá tính",
+    "author": "Đoàn Hựu Viên",
+    "translator": "Verbooks",
+    "partner": "Công ty Cổ phần Văn hoá và Truyền thông VER. Địa chỉ: Số 9D, Hẻm 193/30/2, Phố Cầu Cốc, TDP Hạnh, Phường Tây Mỗ, Thành Phố Hà Nội",
+    "nxb_code": "LĐ",
+    "publisher": "NXB LĐ",
+    "registration_number": "5490-2026/CXBTV/3-373/LĐ",
+    "is_manga": false
+  },
+  {
+    "title": "Tự hào truyền thống, kiến tạo tương lai (Bìa: có logo 60 năm Trường Đại học Công nghiệp và Thương mại Hà Nội 1967-2027, và logo HITU)",
+    "author": "Trường Đại học Công nghiệp và Thương mại Hà Nội - Hanoi Industrial And Trade University",
+    "translator": "",
+    "partner": "Trường Đại học Công nghiệp và Thương mại Hà Nội; Thôn Kim Sen, Xã Thuận An, TP. Hà Nội",
+    "nxb_code": "LĐ",
+    "publisher": "NXB LĐ",
+    "registration_number": "5490-2026/CXBTV/2-373/LĐ",
+    "is_manga": false
+  },
+  {
+    "title": "Ảnh hưởng của ràng buộc tài chính đến chuyển đổi số và hiệu quả hoạt động của các doanh nghiệp ngành công nghiệp chế biến, chế tạo Việt Nam (Sách chuyên khảo)",
+    "author": "PGS. TS. Nguyễn Việt Hùng - PGS.TS. Hà Quỳnh Hoa (Đồng chủ biên)",
+    "translator": "",
+    "partner": "PGS. TS. Nguyễn Việt Hùng - Đại học kinh tế quốc dân - 207 Giải Phóng, Hà Nội",
+    "nxb_code": "LĐ",
+    "publisher": "NXB LĐ",
+    "registration_number": "5490-2026/CXBTV/1-373/LĐ",
+    "is_manga": false
+  },
+  {
+    "title": "Tờ rơi Dự phòng vô sinh tại cộng đồng cho vị thành niên, thanh niên",
+    "author": "Bộ Y tế, Cục Dân số",
+    "translator": "",
+    "partner": "Công ty TNHH In ấn Đa Sắc; Địa chỉ: TDP số 7, phường Xuân Phương, TP. Hà Nội",
+    "nxb_code": "KHCNTT",
+    "publisher": "NXB KHCNTT",
+    "registration_number": "5489-2026/CXBTV/13-236/KHCNTT",
+    "is_manga": false
+  },
+  {
+    "title": "Tranh lật Dự phòng vô sinh tại cộng đồng cho vị thành niên, thanh niên",
+    "author": "Bộ Y tế, Cục Dân số",
+    "translator": "",
+    "partner": "Công ty TNHH In ấn Đa Sắc; Địa chỉ: TDP số 7, phường Xuân Phương, TP. Hà Nội",
+    "nxb_code": "KHCNTT",
+    "publisher": "NXB KHCNTT",
+    "registration_number": "5489-2026/CXBTV/12-236/KHCNTT",
+    "is_manga": false
+  },
+  {
+    "title": "Bình dân học vụ số - Kỹ năng số thiết yếu trong học tập công việc và đời sống",
+    "author": "ThS. Trương Yến Minh",
+    "translator": "",
+    "partner": "Công ty cổ phần xuất bản và truyền thông Thăng Long, Địa chỉ: Số 6 Ngách 13/28 Khuất Duy Tiến, Phường Thanh Xuân, TP Hà Nội",
+    "nxb_code": "KHCNTT",
+    "publisher": "NXB KHCNTT",
+    "registration_number": "5489-2026/CXBTV/11-236/KHCNTT",
+    "is_manga": false
+  },
+  {
+    "title": "Phương pháp thử hiệu suất và tải làm việc của ô tô điện",
+    "author": "PGS.TS. Vũ Dương – PGS.TS. Đào Duy Trung (Đồng chủ biên), PGS.TS. Dương Văn Tài",
+    "translator": "",
+    "partner": "PGS.TS. Đào Duy Trung; Địa chỉ: Viện Nghiên cứu Cơ khí, Số 04 đường Phạm Văn Đồng, phường Phú Diễn, TP. Hà Nội",
+    "nxb_code": "KHCNTT",
+    "publisher": "NXB KHCNTT",
+    "registration_number": "5489-2026/CXBTV/10-236/KHCNTT",
+    "is_manga": false
+  },
+  {
+    "title": "Đổi mới phong trào thi đua yêu nước trong kỷ nguyên phát triển mới",
+    "author": "PGS.TS. Nguyễn Thị Nguyệt",
+    "translator": "",
+    "partner": "Công ty cổ phần xuất bản và truyền thông Thăng Long, Địa chỉ: Số 6 Ngách 13/28 Khuất Duy Tiến, Phường Thanh Xuân, TP Hà Nội",
+    "nxb_code": "KHCNTT",
+    "publisher": "NXB KHCNTT",
+    "registration_number": "5489-2026/CXBTV/9-236/KHCNTT",
+    "is_manga": false
+  },
+  {
+    "title": "Thi đua yêu nước Việt Nam – Tư tưởng, lý luận, truyền thống và hành trình phát triển",
+    "author": "ThS. Bùi Thị Ánh Hồng",
+    "translator": "",
+    "partner": "Công ty cổ phần xuất bản và truyền thông Thăng Long, Địa chỉ: Số 6 Ngách 13/28 Khuất Duy Tiến, Phường Thanh Xuân, TP Hà Nội",
+    "nxb_code": "KHCNTT",
+    "publisher": "NXB KHCNTT",
+    "registration_number": "5489-2026/CXBTV/8-236/KHCNTT",
+    "is_manga": false
+  },
+  {
+    "title": "Phương pháp thử hiệu suất và tải làm việc của ô tô điện",
+    "author": "PGS.TS. Vũ Dương – PGS.TS. Đào Duy Trung (Đồng chủ biên), PGS.TS. Dương Văn Tài",
+    "translator": "",
+    "partner": "PGS.TS. Đào Duy Trung; Địa chỉ: Viện Nghiên cứu Cơ khí, Số 04 đường Phạm Văn Đồng, phường Phú Diễn, TP. Hà Nội",
+    "nxb_code": "KHCNTT",
+    "publisher": "NXB KHCNTT",
+    "registration_number": "5489-2026/CXBTV/7-236/KHCNTT",
+    "is_manga": false
+  },
+  {
+    "title": "Một số cây dược liệu Việt Nam: giá trị và tiềm năng kinh tế - Tập 1. Các loài thuộc chi Sâm (Panax L.)",
+    "author": "TS. Lê Thị Minh Phương (Chủ biên), TS. Nghiêm Tiến Chung, TS. Phan Minh Đức, TS. Nguyễn Tuấn Lượng, ThS. Nguyễn Trung Quân, ThS. Nghiêm Đức Trọng, ThS. Vũ Hà My",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "KHCNTT",
+    "publisher": "NXB KHCNTT",
+    "registration_number": "5489-2026/CXBTV/6-236/KHCNTT",
+    "is_manga": false
+  },
+  {
+    "title": "Xanh hóa sản xuất nhằm phát triển bền vững ở Việt Nam",
+    "author": "PGS.TS. Nguyễn Thị Nguyệt (Chủ biên) PGS.TS. Đỗ Thị Bình;TS. Nguyễn Công Nam;NCS: Hoàng Hương Giang;ThS. Lê Duy",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "KHCNTT",
+    "publisher": "NXB KHCNTT",
+    "registration_number": "5489-2026/CXBTV/5-236/KHCNTT",
+    "is_manga": false
+  },
+  {
+    "title": "Xây dựng hệ điều hành doanh nghiệp số: Từ tư duy đến hành động",
+    "author": "TS. Tạ Tuấn Anh",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "KHCNTT",
+    "publisher": "NXB KHCNTT",
+    "registration_number": "5489-2026/CXBTV/4-236/KHCNTT",
+    "is_manga": false
+  },
+  {
+    "title": "Ô nhiễm không khí trong nhà",
+    "author": "Nghiêm Trung Dũng",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "KHCNTT",
+    "publisher": "NXB KHCNTT",
+    "registration_number": "5489-2026/CXBTV/3-236/KHCNTT",
+    "is_manga": false
+  },
+  {
+    "title": "Lập kế hoạch truyền thông thay đổi hành vi sức khỏe",
+    "author": "TS. Nguyễn Thị Kim Liên, ThS. Trịnh Ngọc Quang, ThS. Lý Thu Hiền",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "KHCNTT",
+    "publisher": "NXB KHCNTT",
+    "registration_number": "5489-2026/CXBTV/2-236/KHCNTT",
+    "is_manga": false
+  },
+  {
+    "title": "Hướng dẫn cộng đồng thực hiện các hành vi phòng bệnh và nâng cao sức khỏe",
+    "author": "TS. Nguyễn Thị Kim Liên, ThS. Trịnh Ngọc Quang",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "KHCNTT",
+    "publisher": "NXB KHCNTT",
+    "registration_number": "5489-2026/CXBTV/1-236/KHCNTT",
+    "is_manga": false
+  },
+  {
+    "title": "Sổ công tác",
+    "author": "CHI NHÁNH PETROLIMEX PLEIKU - CÔNG TY THHH MTV PETROLIMEX GIA LAI",
+    "translator": "",
+    "partner": "CÔNG TY CỔ PHẦN TRUYỀN THÔNG THIÊN TRÀ-130 Trần Nhật Duật, Phường Hoàn Kiếm, Hà Nội, Việt Nam",
+    "nxb_code": "KTTC",
+    "publisher": "NXB KTTC",
+    "registration_number": "5488-2026/CXBTV/6-199/KTTC",
+    "is_manga": false
+  },
+  {
+    "title": "Lịch Cát tường Ngũ hành Thổ",
+    "author": "Công ty Cổ phần Công Nghệ Tiên Đoán Tương Lai Mom",
+    "translator": "",
+    "partner": "Công ty Cổ phần Công Nghệ Tiên Đoán Tương Lai Mom - Số 78-80 Lý Chính Thắng, Phường Xuân Hòa, Thành phố Hồ Chí Minh",
+    "nxb_code": "KTTC",
+    "publisher": "NXB KTTC",
+    "registration_number": "5488-2026/CXBTV/5-199/KTTC",
+    "is_manga": false
+  },
+  {
+    "title": "Lịch Cát tường Ngũ hành Hỏa",
+    "author": "Công ty Cổ phần Công Nghệ Tiên Đoán Tương Lai Mom",
+    "translator": "",
+    "partner": "Công ty Cổ phần Công Nghệ Tiên Đoán Tương Lai Mom - Số 78-80 Lý Chính Thắng, Phường Xuân Hòa, Thành phố Hồ Chí Minh",
+    "nxb_code": "KTTC",
+    "publisher": "NXB KTTC",
+    "registration_number": "5488-2026/CXBTV/4-199/KTTC",
+    "is_manga": false
+  },
+  {
+    "title": "Lịch Cát tường Ngũ hành Thủy",
+    "author": "Công ty Cổ phần Công Nghệ Tiên Đoán Tương Lai Mom",
+    "translator": "",
+    "partner": "Công ty Cổ phần Công Nghệ Tiên Đoán Tương Lai Mom - Số 78-80 Lý Chính Thắng, Phường Xuân Hòa, Thành phố Hồ Chí Minh",
+    "nxb_code": "KTTC",
+    "publisher": "NXB KTTC",
+    "registration_number": "5488-2026/CXBTV/3-199/KTTC",
+    "is_manga": false
+  },
+  {
+    "title": "Lịch Cát tường Ngũ hành Mộc",
+    "author": "Công ty Cổ phần Công Nghệ Tiên Đoán Tương Lai Mom",
+    "translator": "",
+    "partner": "Công ty Cổ phần Công Nghệ Tiên Đoán Tương Lai Mom - Số 78-80 Lý Chính Thắng, Phường Xuân Hòa, Thành phố Hồ Chí Minh",
+    "nxb_code": "KTTC",
+    "publisher": "NXB KTTC",
+    "registration_number": "5488-2026/CXBTV/2-199/KTTC",
+    "is_manga": false
+  },
+  {
+    "title": "Lịch Cát tường Ngũ hành Kim",
+    "author": "Công ty Cổ phần Công Nghệ Tiên Đoán Tương Lai Mom",
+    "translator": "",
+    "partner": "Công ty Cổ phần Công Nghệ Tiên Đoán Tương Lai Mom - Số 78-80 Lý Chính Thắng, Phường Xuân Hòa, Thành phố Hồ Chí Minh",
+    "nxb_code": "KTTC",
+    "publisher": "NXB KTTC",
+    "registration_number": "5488-2026/CXBTV/1-199/KTTC",
+    "is_manga": false
+  },
+  {
+    "title": "Tài liệu học tập: Hướng dẫn kiến tập công tác xã hội",
+    "author": "Bộ Nội vụ - Trường Đại học Lao động - Xã hội;ThS. Đỗ Thị Ngọc Bích (Chủ biên)",
+    "translator": "",
+    "partner": "Công ty Cổ phần kinh doanh In Tuấn Nam. Địa chỉ: Số 50 ngõ 345 đường Khương Trung, p. Khương Đình, Hà Nội",
+    "nxb_code": "LĐ",
+    "publisher": "NXB LĐ",
+    "registration_number": "5487-2026/CXBTV/10-381/LĐ",
+    "is_manga": false
+  },
+  {
+    "title": "Công tác xã hội với bạo lực học đường - Lý luận, thực tiễn và giải pháp can thiệp",
+    "author": "Đại học Quốc gia Hà Nội - Trường Đại học Khoa học xã hội và nhân văn;TS. Đặng Kim Khánh Ly - PGS. TS. Nguyễn Thị Kim Hoa (Đồng chủ biên)",
+    "translator": "",
+    "partner": "Công ty Cổ phần In và Thương mại Ngọc Hưng. Địa chỉ: Số 296 đường Phúc Diễn, Tổ dân phố số 1, phường Xuân Phương, Hà Nội",
+    "nxb_code": "LĐ",
+    "publisher": "NXB LĐ",
+    "registration_number": "5487-2026/CXBTV/9-381/LĐ",
+    "is_manga": false
+  },
+  {
+    "title": "Niềm hy vọng",
+    "author": "Phan Văn Điển",
+    "translator": "",
+    "partner": "Công ty TNHH Trung tâm sách và thiết bị thư viện. Địa chỉ: 83 Lý Nam Đế, phường Hoàn Kiếm, Hà Nội",
+    "nxb_code": "LĐ",
+    "publisher": "NXB LĐ",
+    "registration_number": "5487-2026/CXBTV/8-381/LĐ",
+    "is_manga": false
+  },
+  {
+    "title": "Nhà của pháp sư",
+    "author": "Emanuele Trevi",
+    "translator": "Nhị Linh",
+    "partner": "Công ty TNHH VITA NOVA. Địa chỉ: Số 57A, ngõ 77, đường 8-3, Phường Bạch Mai, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+    "nxb_code": "LĐ",
+    "publisher": "NXB LĐ",
+    "registration_number": "5487-2026/CXBTV/7-381/LĐ",
+    "is_manga": false
+  },
+  {
+    "title": "Nicholas Nickleby - Tập 2",
+    "author": "Dickens",
+    "translator": "Nguyễn Hoài",
+    "partner": "Công ty TNHH VITA NOVA. Địa chỉ: Số 57A, ngõ 77, đường 8-3, Phường Bạch Mai, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+    "nxb_code": "LĐ",
+    "publisher": "NXB LĐ",
+    "registration_number": "5487-2026/CXBTV/6-381/LĐ",
+    "is_manga": false
+  },
+  {
+    "title": "Nghìn lẻ một đêm nữa",
+    "author": "Stevenson",
+    "translator": "AH-CH",
+    "partner": "Công ty TNHH VITA NOVA. Địa chỉ: Số 57A, ngõ 77, đường 8-3, Phường Bạch Mai, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+    "nxb_code": "LĐ",
+    "publisher": "NXB LĐ",
+    "registration_number": "5487-2026/CXBTV/5-381/LĐ",
+    "is_manga": false
+  },
+  {
+    "title": "Ngả sang Ấn Độ",
+    "author": "E. M. Forster",
+    "translator": "Gia Hải",
+    "partner": "Công ty TNHH VITA NOVA. Địa chỉ: Số 57A, ngõ 77, đường 8-3, Phường Bạch Mai, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+    "nxb_code": "LĐ",
+    "publisher": "NXB LĐ",
+    "registration_number": "5487-2026/CXBTV/4-381/LĐ",
+    "is_manga": false
+  },
+  {
+    "title": "Absalom, Absalom!",
+    "author": "Faulkner",
+    "translator": "BGB",
+    "partner": "Công ty TNHH VITA NOVA. Địa chỉ: Số 57A, ngõ 77, đường 8-3, Phường Bạch Mai, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+    "nxb_code": "LĐ",
+    "publisher": "NXB LĐ",
+    "registration_number": "5487-2026/CXBTV/3-381/LĐ",
+    "is_manga": false
+  },
+  {
+    "title": "Người phụ nữ bị bỏ và Sao cho trong ấm",
+    "author": "Balzac",
+    "translator": "NL",
+    "partner": "Công ty TNHH VITA NOVA. Địa chỉ: Số 57A, ngõ 77, đường 8-3, Phường Bạch Mai, Quận Hai Bà Trưng, Thành phố Hà Nội, Việt Nam",
+    "nxb_code": "LĐ",
+    "publisher": "NXB LĐ",
+    "registration_number": "5487-2026/CXBTV/2-381/LĐ",
+    "is_manga": false
+  },
+  {
+    "title": "Cách ngăn cản nam chính phát điên (Tập 1)",
+    "author": "Bạo Sao Tiểu Hoàng Qua",
+    "translator": "Thư",
+    "partner": "Công ty Cổ phần Văn hóa và Truyền thông Linh Lan - Nhãn sách Gumibooks Địa chỉ: Số 60 đường Liên Thôn 2, Xã Ô Diên, Thành phố Hà Nội, Việt Nam",
+    "nxb_code": "LĐ",
+    "publisher": "NXB LĐ",
+    "registration_number": "5487-2026/CXBTV/1-381/LĐ",
+    "is_manga": false
+  },
+  {
+    "title": "Giáo trình Tổng hợp phi đối xứng",
+    "author": "Trường Đại học Sài Gòn - Nguyễn Thị Lan Hương (Chủ biên)",
+    "translator": "",
+    "partner": "Công ty TNHH Sách Khoa học và Kỹ thuật, Địa chỉ: Thôn 3 Nam Phù, Hà Nội",
+    "nxb_code": "KHCNTT",
+    "publisher": "NXB KHCNTT",
+    "registration_number": "5486-2026/CXBTV/2-237/KHCNTT",
+    "is_manga": false
+  },
+  {
+    "title": "Cẩm nang đổi mới sáng tạo trong hoạt động xuất khẩu",
+    "author": "Đào Ngọc Tiến (chủ biên)",
+    "translator": "",
+    "partner": "Lê Thị Thu Hà, địa chỉ: 91 Phố Chùa Láng, phường Láng, TP. Hà Nội",
+    "nxb_code": "KHCNTT",
+    "publisher": "NXB KHCNTT",
+    "registration_number": "5486-2026/CXBTV/1-237/KHCNTT",
+    "is_manga": false
+  },
+  {
+    "title": "Lịch 1 tờ 2027- Liên đoàn Lao động tỉnh Phú Thọ",
+    "author": "Nhiều tác giả",
+    "translator": "",
+    "partner": "Bà Bùi Thị Đường- Công ty CP Đầu tư In Đại Dương. Địa chỉ: Tổ 12, TDP Hòa Bình, phường Thanh Miếu, tỉnh Phú Thọ",
+    "nxb_code": "HN",
+    "publisher": "NXB Hà Nội",
+    "registration_number": "5485-2026/CXBTV/20-422/HN",
+    "is_manga": false
+  },
+  {
+    "title": "Mcer Link tập 85 (T12/2026)",
+    "author": "Trường Marie Curie",
+    "translator": "",
+    "partner": "Công ty CP in và truyền thông Hoàng Gia; Địa chỉ: Số 9B hẻm 349/30/20 Minh Khai, phường Vĩnh Tuy, Hà Nội",
+    "nxb_code": "HN",
+    "publisher": "NXB Hà Nội",
+    "registration_number": "5485-2026/CXBTV/19-422/HN",
+    "is_manga": false
+  },
+  {
+    "title": "Giúp bé phát triển tiềm năng Toán học 3 tuổi",
+    "author": "MiLoKids (Biên soạn)",
+    "translator": "",
+    "partner": "Công ty TNHH MTV TM&DV Văn học Minh Long - Địa chỉ: LK 02-03, Dãy B, KĐT Green Pearl, 378 Minh Khai, phường Vĩnh Tuy, Hà Nội",
+    "nxb_code": "HN",
+    "publisher": "NXB Hà Nội",
+    "registration_number": "5485-2026/CXBTV/18-422/HN",
+    "is_manga": false
+  },
+  {
+    "title": "Phù sa mặn - Suối lạc lưng chừng núi (Tập Truyện ngắn)",
+    "author": "Tạ Thị Thanh Hải",
+    "translator": "",
+    "partner": "Liên hiệp các Hội văn học nghệ thuật Việt Nam - Địa chỉ: 51 Trần Hưng Đạo, phường Cửa Nam, Hà Nội",
+    "nxb_code": "HN",
+    "publisher": "NXB Hà Nội",
+    "registration_number": "5485-2026/CXBTV/17-422/HN",
+    "is_manga": false
+  },
+  {
+    "title": "Nước mắt thời gian (Tập Truyện ngắn)",
+    "author": "Trầm Hương",
+    "translator": "",
+    "partner": "Liên hiệp các Hội văn học nghệ thuật Việt Nam - Địa chỉ: 51 Trần Hưng Đạo, phường Cửa Nam, Hà Nội",
+    "nxb_code": "HN",
+    "publisher": "NXB Hà Nội",
+    "registration_number": "5485-2026/CXBTV/16-422/HN",
+    "is_manga": false
+  },
+  {
+    "title": "Tuyển tập truyện ngắn",
+    "author": "Lê Ngọc Minh",
+    "translator": "",
+    "partner": "Liên hiệp các Hội văn học nghệ thuật Việt Nam - Địa chỉ: 51 Trần Hưng Đạo, phường Cửa Nam, Hà Nội",
+    "nxb_code": "HN",
+    "publisher": "NXB Hà Nội",
+    "registration_number": "5485-2026/CXBTV/15-422/HN",
+    "is_manga": false
+  },
+  {
+    "title": "Miền đất hứa (Tiểu thuyết)",
+    "author": "Lê Thanh Kỳ",
+    "translator": "",
+    "partner": "Liên hiệp các Hội văn học nghệ thuật Việt Nam - Địa chỉ: 51 Trần Hưng Đạo, phường Cửa Nam, Hà Nội",
+    "nxb_code": "HN",
+    "publisher": "NXB Hà Nội",
+    "registration_number": "5485-2026/CXBTV/14-422/HN",
+    "is_manga": false
+  },
+  {
+    "title": "Đêm rừng - Hoa sóng (Tiểu thuyết)",
+    "author": "Nguyễn Duy Liễm",
+    "translator": "",
+    "partner": "Liên hiệp các Hội văn học nghệ thuật Việt Nam - Địa chỉ: 51 Trần Hưng Đạo, phường Cửa Nam, Hà Nội",
+    "nxb_code": "HN",
+    "publisher": "NXB Hà Nội",
+    "registration_number": "5485-2026/CXBTV/13-422/HN",
+    "is_manga": false
+  },
+  {
+    "title": "Tượng đồng đen một chân (Tiểu thuyết)",
+    "author": "Xuân Đức",
+    "translator": "",
+    "partner": "Liên hiệp các Hội văn học nghệ thuật Việt Nam - Địa chỉ: 51 Trần Hưng Đạo, phường Cửa Nam, Hà Nội",
+    "nxb_code": "HN",
+    "publisher": "NXB Hà Nội",
+    "registration_number": "5485-2026/CXBTV/12-422/HN",
+    "is_manga": false
+  },
+  {
+    "title": "Bến đò xưa lặng lẽ (Tiểu thuyết)",
+    "author": "Xuân Đức",
+    "translator": "",
+    "partner": "Liên hiệp các Hội văn học nghệ thuật Việt Nam - Địa chỉ: 51 Trần Hưng Đạo, phường Cửa Nam, Hà Nội",
+    "nxb_code": "HN",
+    "publisher": "NXB Hà Nội",
+    "registration_number": "5485-2026/CXBTV/11-422/HN",
+    "is_manga": false
+  },
+  {
+    "title": "Đêm trắng của đức giáo Tông (Tiểu thuyết)",
+    "author": "Trầm Hương",
+    "translator": "",
+    "partner": "Liên hiệp các Hội văn học nghệ thuật Việt Nam - Địa chỉ: 51 Trần Hưng Đạo, phường Cửa Nam, Hà Nội",
+    "nxb_code": "HN",
+    "publisher": "NXB Hà Nội",
+    "registration_number": "5485-2026/CXBTV/10-422/HN",
+    "is_manga": false
+  },
+  {
+    "title": "Từ biên giới Tây Nam đến đất nước chùa Tháp (Trọn bộ 3 tập) (Truyện ký)",
+    "author": "Trần Ngọc Phú",
+    "translator": "",
+    "partner": "Liên hiệp các Hội văn học nghệ thuật Việt Nam - Địa chỉ: 51 Trần Hưng Đạo, phường Cửa Nam, Hà Nội",
+    "nxb_code": "HN",
+    "publisher": "NXB Hà Nội",
+    "registration_number": "5485-2026/CXBTV/9-422/HN",
+    "is_manga": false
+  },
+  {
+    "title": "Cánh đồng Chum gió hát (Tiểu thuyết lịch sử)",
+    "author": "Nguyễn Anh Dũng",
+    "translator": "",
+    "partner": "Liên hiệp các Hội văn học nghệ thuật Việt Nam - Địa chỉ: 51 Trần Hưng Đạo, phường Cửa Nam, Hà Nội",
+    "nxb_code": "HN",
+    "publisher": "NXB Hà Nội",
+    "registration_number": "5485-2026/CXBTV/8-422/HN",
+    "is_manga": false
+  },
+  {
+    "title": "Hoa đồng chiêm - Hùm xám đeo côn bát (Truyện ký - Tiểu thuyết)",
+    "author": "Quang Đại",
+    "translator": "",
+    "partner": "Liên hiệp các Hội văn học nghệ thuật Việt Nam - Địa chỉ: 51 Trần Hưng Đạo, phường Cửa Nam, Hà Nội",
+    "nxb_code": "HN",
+    "publisher": "NXB Hà Nội",
+    "registration_number": "5485-2026/CXBTV/7-422/HN",
+    "is_manga": false
+  },
+  {
+    "title": "Lối nhỏ mùa thu (Tập Truyện ngắn)",
+    "author": "Phùng Phương Quý",
+    "translator": "",
+    "partner": "Liên hiệp các Hội văn học nghệ thuật Việt Nam - Địa chỉ: 51 Trần Hưng Đạo, phường Cửa Nam, Hà Nội",
+    "nxb_code": "HN",
+    "publisher": "NXB Hà Nội",
+    "registration_number": "5485-2026/CXBTV/6-422/HN",
+    "is_manga": false
+  },
+  {
+    "title": "Đêm Sài Gòn không ngủ (Tiểu thuyết)",
+    "author": "Trầm Hương",
+    "translator": "",
+    "partner": "Liên hiệp các Hội văn học nghệ thuật Việt Nam - Địa chỉ: 51 Trần Hưng Đạo, phường Cửa Nam, Hà Nội",
+    "nxb_code": "HN",
+    "publisher": "NXB Hà Nội",
+    "registration_number": "5485-2026/CXBTV/5-422/HN",
+    "is_manga": false
+  },
+  {
+    "title": "Hai người bạn lính (Tập Truyện ngắn)",
+    "author": "Vũ Công Chiến",
+    "translator": "",
+    "partner": "Liên hiệp các Hội văn học nghệ thuật Việt Nam - Địa chỉ: 51 Trần Hưng Đạo, phường Cửa Nam, Hà Nội",
+    "nxb_code": "HN",
+    "publisher": "NXB Hà Nội",
+    "registration_number": "5485-2026/CXBTV/4-422/HN",
+    "is_manga": false
+  },
+  {
+    "title": "Họ là những người lính (Tiểu thuyết)",
+    "author": "Vũ Công Chiến",
+    "translator": "",
+    "partner": "Liên hiệp các Hội văn học nghệ thuật Việt Nam - Địa chỉ: 51 Trần Hưng Đạo, phường Cửa Nam, Hà Nội",
+    "nxb_code": "HN",
+    "publisher": "NXB Hà Nội",
+    "registration_number": "5485-2026/CXBTV/3-422/HN",
+    "is_manga": false
+  },
+  {
+    "title": "Tuyển chọn những tác phẩm được giải (Thơ- Trường ca)",
+    "author": "Lê Thị Mây",
+    "translator": "",
+    "partner": "Liên hiệp các Hội văn học nghệ thuật Việt Nam - Địa chỉ: 51 Trần Hưng Đạo, phường Cửa Nam, Hà Nội",
+    "nxb_code": "HN",
+    "publisher": "NXB Hà Nội",
+    "registration_number": "5485-2026/CXBTV/2-422/HN",
+    "is_manga": false
+  },
+  {
+    "title": "Chuyện làng - Cánh cửa cuối cùng (Truyện ngắn - Tiểu thuyết)",
+    "author": "Nguyễn Trọng Luân",
+    "translator": "",
+    "partner": "Liên hiệp các Hội văn học nghệ thuật Việt Nam - Địa chỉ: 51 Trần Hưng Đạo, phường Cửa Nam, Hà Nội",
+    "nxb_code": "HN",
+    "publisher": "NXB Hà Nội",
+    "registration_number": "5485-2026/CXBTV/1-422/HN",
+    "is_manga": false
+  },
+  {
+    "title": "Xây dựng giai cấp Nông dân Việt Nam trong thời kỳ đổi mới",
+    "author": "Học viện Chính trị quốc gia Hồ Chí Minh, TS Nguyễn Danh Lợi (Chủ biên)",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "LLCT",
+    "publisher": "NXB LLCT",
+    "registration_number": "5484-2026/CXBTV/3-94/LLCT",
+    "is_manga": false
+  },
+  {
+    "title": "Phòng, chống tham nhũng trong hoạch định chính sách công ở Việt Nam hiện nay (Sách chuyên khảo)",
+    "author": "Học viện Chính trị quốc gia Hồ Chí Minh, TS Nguyễn Thanh Bình (Chủ biên)",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "LLCT",
+    "publisher": "NXB LLCT",
+    "registration_number": "5484-2026/CXBTV/2-94/LLCT",
+    "is_manga": false
+  },
+  {
+    "title": "Phát triển dịch vụ Logistic ở vùng Đông Nam Bộ theo tinh thần Nghị quyết số 24-NQ/TW của Bộ Chính trị",
+    "author": "Học viện Chính trị quốc gia Hồ Chí Minh - PGS.TS Nguyễn Hoàng Phương (Chủ biên)",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "LLCT",
+    "publisher": "NXB LLCT",
+    "registration_number": "5484-2026/CXBTV/1-94/LLCT",
+    "is_manga": false
+  },
+  {
+    "title": "Từ điển thuật ngữ tình báo quân sự Nga - Việt",
+    "author": "Bộ Quốc phòng, Học viện Khoa học quân sự",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "QĐND",
+    "publisher": "NXB QĐND",
+    "registration_number": "5483-2026/CXBTV/5-87/QĐND",
+    "is_manga": false
+  },
+  {
+    "title": "Từ điển thuật ngữ tình báo quân sự Anh - Việt",
+    "author": "Bộ Quốc phòng, Học viện Khoa học quân sự",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "QĐND",
+    "publisher": "NXB QĐND",
+    "registration_number": "5483-2026/CXBTV/4-87/QĐND",
+    "is_manga": false
+  },
+  {
+    "title": "Chân dung Bộ đội Cụ Hồ - quyển 4",
+    "author": "Hội cựu chiến binh tỉnh Lào Cai",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "QĐND",
+    "publisher": "NXB QĐND",
+    "registration_number": "5483-2026/CXBTV/3-87/QĐND",
+    "is_manga": false
+  },
+  {
+    "title": "Kỷ yếu Hội thảo khoa học đưa tiếng Anh trở thành ngôn ngữ thứ hai tại các học viện, trường quân đội: từ tầm nhìn đến hành động",
+    "author": "Bộ Quốc phòng, Học viện Khoa học quân sự",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "QĐND",
+    "publisher": "NXB QĐND",
+    "registration_number": "5483-2026/CXBTV/2-87/QĐND",
+    "is_manga": false
+  },
+  {
+    "title": "Một số chiến dịch trong kháng chiến chống thực dân Pháp (1945-1954) - tập 2: 1950",
+    "author": "Bộ Quốc phòng, Viện Chiến lược và lịch sử quốc phòng Việt Nam",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "QĐND",
+    "publisher": "NXB QĐND",
+    "registration_number": "5483-2026/CXBTV/1-87/QĐND",
+    "is_manga": false
+  },
+  {
+    "title": "Kết quả kiểm kê diện tích đất đai của cả nước năm 2024",
+    "author": "Bộ Nông nghiệp và Môi trường",
+    "translator": "",
+    "partner": "Công ty TNHH Trí Tuệ Ngày Mới Địa chỉ: Số 14 ngõ 42 đường Kim Giang, phường Khương Đình, thành phố Hà Nội",
+    "nxb_code": "NN",
+    "publisher": "NXB NN",
+    "registration_number": "5482-2026/CXBTV/1-137/NN",
+    "is_manga": false
+  },
+  {
+    "title": "Hành trình 9 năm kiến tạo và đồng hành (Tổng kết Dự án Hỗ trợ kỹ thuật “Nâng cao hiệu quả các chương trình, chính sách phát triển và sáng kiến giảm nghèo vùng dân tộc thiểu số và miền núi” (EMPS))",
+    "author": "Ban Quản lý Dự án EMPS",
+    "translator": "",
+    "partner": "Ban Quản lí dự án EMPS thuộc Bộ Dân tộc và Tôn giáo (Địa chỉ: Số 349 phố Đội Cấn, phường Ngọc Hà, thành phố Hà Nội)",
+    "nxb_code": "ĐHTN",
+    "publisher": "NXB ĐHTN",
+    "registration_number": "5481-2026/CXBTV/1-276/ĐHTN",
+    "is_manga": false
+  },
+  {
+    "title": "Vọng đất trời Đồng Lộc",
+    "author": "Đào Thắng",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "QĐND",
+    "publisher": "NXB QĐND",
+    "registration_number": "5480-2026/CXBTV/23-88/QĐND",
+    "is_manga": false
+  },
+  {
+    "title": "Ký ức một thời chưa xa",
+    "author": "Bích Trang",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "QĐND",
+    "publisher": "NXB QĐND",
+    "registration_number": "5480-2026/CXBTV/22-88/QĐND",
+    "is_manga": false
+  },
+  {
+    "title": "Tài hoa ra trận",
+    "author": "Báo Quân đội nhân dân",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "QĐND",
+    "publisher": "NXB QĐND",
+    "registration_number": "5480-2026/CXBTV/21-88/QĐND",
+    "is_manga": false
+  },
+  {
+    "title": "Cây nhãn mang sáu vành tang liệt sĩ",
+    "author": "Nguyễn Văn Điền",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "QĐND",
+    "publisher": "NXB QĐND",
+    "registration_number": "5480-2026/CXBTV/20-88/QĐND",
+    "is_manga": false
+  },
+  {
+    "title": "Phát triển nông nghiệp thông minh ở Việt Nam",
+    "author": "Trần Viết Sung",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "QĐND",
+    "publisher": "NXB QĐND",
+    "registration_number": "5480-2026/CXBTV/19-88/QĐND",
+    "is_manga": false
+  },
+  {
+    "title": "Quân đội với nhiệm vụ lao động sản xuất trong thời kỳ mới - từ tạo nguồn lực đến kiến tạo năng lực chiến lược quốc gia",
+    "author": "Thiếu tướng, PGS, TS Trần Trung Tín",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "QĐND",
+    "publisher": "NXB QĐND",
+    "registration_number": "5480-2026/CXBTV/18-88/QĐND",
+    "is_manga": false
+  },
+  {
+    "title": "Phát huy giá trị văn hóa Việt Nam trong xây dựng Quân đội nhân dân Việt Nam thời kỳ mới",
+    "author": "PGS, TS Hoàng Văn Phai;TS Bùi Thanh Cao (Đồng chủ biên)",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "QĐND",
+    "publisher": "NXB QĐND",
+    "registration_number": "5480-2026/CXBTV/17-88/QĐND",
+    "is_manga": false
+  },
+  {
+    "title": "Học thuyết hình thái kinh tế - xã hội của chủ nghĩa Mác - Lênin, giá trị và sự vận dụng, phát triển sáng tạo ở Việt Nam",
+    "author": "GS, TS Trần Văn Phòng (Chủ biên)",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "QĐND",
+    "publisher": "NXB QĐND",
+    "registration_number": "5480-2026/CXBTV/16-88/QĐND",
+    "is_manga": false
+  },
+  {
+    "title": "Vận dụng và phát triển sáng tạo phương pháp cách mạng Hồ Chí Minh trong xây dựng và phát triển đất nước",
+    "author": "PGS, TS Đặng Quang Định (Chủ biên)",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "QĐND",
+    "publisher": "NXB QĐND",
+    "registration_number": "5480-2026/CXBTV/15-88/QĐND",
+    "is_manga": false
+  },
+  {
+    "title": "Những trận đánh của lực lượng vũ trang đồng bằng sông Cửu Long (tập 16)",
+    "author": "Đảng ủy, Bộ tư lệnh Quân khu 9",
+    "translator": "",
+    "partner": "Bộ tham mưu Quân khu 9, Cách mạng tháng Tám, phường Bình Thủy, thành phố Cần Thơ",
+    "nxb_code": "QĐND",
+    "publisher": "NXB QĐND",
+    "registration_number": "5480-2026/CXBTV/14-88/QĐND",
+    "is_manga": false
+  },
+  {
+    "title": "Văn hóa chính trị Hồ Chí Minh",
+    "author": "Tiến sĩ Phan Thị Hiên (chủ biên)",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "QĐND",
+    "publisher": "NXB QĐND",
+    "registration_number": "5480-2026/CXBTV/13-88/QĐND",
+    "is_manga": false
+  },
+  {
+    "title": "Kinh nghiệm lãnh đạo, chỉ huy, quản lý đơn vị - vận dụng trong nhiệm vụ quân sự, quốc phòng, bảo vệ Tổ quốc",
+    "author": "Bộ Quốc phòng",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "QĐND",
+    "publisher": "NXB QĐND",
+    "registration_number": "5480-2026/CXBTV/12-88/QĐND",
+    "is_manga": false
+  },
+  {
+    "title": "Tổng kết công tác đảng, công tác chính trị của Tổng cục Hậu cần - kỹ thuật trong thực hiện nhiệm vụ phòng, chống thiên tai, dịch bệnh, cứu hộ, cứu nạn và bảo vệ môi trường (1975-2025)",
+    "author": "Bộ Quốc phòng, Tổng cục Hậu cần - kỹ thuật",
+    "translator": "",
+    "partner": "",
+    "nxb_code": "QĐND",
+    "publisher": "NXB QĐND",
+    "registration_number": "5480-2026/CXBTV/11-88/QĐND",
+    "is_manga": false
+  },
+  {
+    "title": "Vũ khí mạng",
+    "author": "Thiếu tướng, Thạc sĩ Hà Văn Hưng",
+    "translator": "",
+    "partner": "Học viện Khoa học quân sự, 322E Lê Trọng Tấn, Hà Nội",
+    "nxb_code": "QĐND",
+    "publisher": "NXB QĐND",
+    "registration_number": "5480-2026/CXBTV/10-88/QĐND",
+    "is_manga": false
+  },
+  {
+    "title": "Hải Nam trong triển khai sáng kiến chiến lược quốc gia của Trung Quốc",
+    "author": "Đại tá, PGS, TS Tôn Thất Bình",
+    "translator": "",
+    "partner": "Học viện Khoa học quân sự, 322E Lê Trọng Tấn, Hà Nội",
+    "nxb_code": "QĐND",
+    "publisher": "NXB QĐND",
+    "registration_number": "5480-2026/CXBTV/9-88/QĐND",
+    "is_manga": false
+  },
+  {
+    "title": "Tình báo kinh tế của một số nước trên thế giới",
+    "author": "Trung tướng, tiến sĩ Trần Công Chính (Chủ biên)",
+    "translator": "",
+    "partner": "Học viện Khoa học quân sự, 322E Lê Trọng Tấn, Hà Nội",
+    "nxb_code": "QĐND",
+    "publisher": "NXB QĐND",
+    "registration_number": "5480-2026/CXBTV/8-88/QĐND",
+    "is_manga": false
+  },
+  {
+    "title": "Tình báo quân sự của một số nước trên thế giới",
+    "author": "Trung tướng, tiến sĩ Trần Công Chính (Chủ biên)",
+    "translator": "",
+    "partner": "Học viện Khoa học quân sự, 322E Lê Trọng Tấn, Hà Nội",
+    "nxb_code": "QĐND",
+    "publisher": "NXB QĐND",
+    "registration_number": "5480-2026/CXBTV/7-88/QĐND",
+    "is_manga": false
   }
 ]
